@@ -1,0 +1,30 @@
+# Файлы конфигурации пользователя
+*.pro.user
+*.pro.user.*
+*.qmake.stash
+*.qmake.cache
+
+# Папки сборки
+build-*/
+build_*/
+
+# Файлы компиляции
+*.o
+*.obj
+*.a
+*.ilk
+*.pch
+*.pdb
+*.exp
+
+# Сгенерированные файлы Qt
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+Makefile*
+
+# Исполняемые файлы
+*.exe
+*.app
+*.dylib
+*.so
